@@ -17,14 +17,6 @@ I'm a **first-year B.Tech Computer Science and Engineering student at KIIT**, pa
 - **Programming Languages:** Python, C (beginner)
 - **Tools:** Git, GitHub, VS Code
 
-## 📂 My Projects
-
-| Project | Description |
-|---|---|
-| [Python Expense Tracker](https://github.com/2605093-kiit/python-expense-tracker) | A Python application for managing and tracking expenses. |
-| [Python Weather App](https://github.com/2605093-kiit/python-weather-app) | A weather application using the OpenWeather API. |
-| [Jarvis Voice Assistant](https://github.com/2605093-kiit/jarvis-voice-assistant) | A voice assistant built with Python. |
-
 ## 🌱 Currently Working On
 
 - Strengthening my Python fundamentals
